@@ -24,7 +24,8 @@ To recommend movies similar to a given movie using:
 * Feature engineering
 * Similarity measurement
 
----
+<img width="1436" height="726" alt="image" src="https://github.com/user-attachments/assets/1a7b8772-d6a1-480c-8b1d-af97f631f5a5" />
+
 
 ## 📊 Dataset
 
@@ -145,6 +146,7 @@ vectors = cv.fit_transform(new_df['tags']).toarray()
 from sklearn.metrics.pairwise import cosine_similarity
 similarity = cosine_similarity(vectors)
 ```
+<img width="790" height="748" alt="image" src="https://github.com/user-attachments/assets/7e069ec4-66cf-4ce5-a58e-64460cfc1c45" />
 
 ---
 
@@ -197,6 +199,7 @@ John Carter
 * Recommends movies with **highest similarity scores**
 
 ---
+<img width="832" height="446" alt="image" src="https://github.com/user-attachments/assets/44903b74-fc79-4f09-b065-2e716a878422" />
 
 ## 📁 Project Structure
 
